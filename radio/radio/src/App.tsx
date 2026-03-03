@@ -58,6 +58,7 @@ const stations = [
       { name: "Out of Time", url: "/songs/Out_of_time.mp3" },
       { name: "Lost In Japan", url: "/songs/Lost_In_Japan.mp3" },
       { name: "Baby Doll", url: "/songs/Baby_Doll.mp3" },
+      { name: "Diet Pepsi", url: "/songs/Diet_Pepsi.mp3" },
       { name: "Attracted To You", url: "/songs/Attracted_To_You.mp3" }
     ]
   }
