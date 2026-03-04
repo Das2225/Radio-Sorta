@@ -35,7 +35,31 @@ const stations = [
       { name: "Guzarish", url: "/songs/Guzarish.mp3" },
       { name: "Bachna Ae Haseeno", url: "/songs/Bachna_Ae_Haseeno.mp3" },
       { name: "Ambarsariya", url: "/songs/Ambarsariya.mp3" },
+      { name: "Arziyan", url: "/songs/Arziyan.mp3" },
+      { name: "Bol Na Halke Halke", url: "/songs/Bol_Na_Halke_Halke.mp3" },
+      { name: "Chammak Challo", url: "/songs/Chammak_Challo.mp3" },
+      { name: "Jab Se Tere Naina", url: "/songs/Jab_Se_Tere_Naina.mp3" },
+      { name: "Masakali", url: "/songs/Masakali.mp3" },
+      { name: "Mast Magan", url: "/songs/Mast_Magan.mp3" },
+      { name: "Rabba Main Toh Mar Gaya Oye", url: "/songs/Rabba_Main_Toh_Mar_Gaya_Oye.mp3" },
+      { name: "Rehna Tu", url: "/songs/Rehna_Tu.mp3" },
+      { name: "Tere Naina", url: "/songs/Tere_Naina.mp3" },
       { name: "Allah Ke Bande", url: "/songs/Allah_Ke_Bande.mp3" }
+    ]
+  },
+  {
+    name: "Retro Bolly",
+    fm: "98.7 FM",
+    tracks: [
+      { name: "Yaad Aa Raha Hai", url: "/songs/Yaad_Aa_Raha_Hai.mp3" },
+      { name: "Pal Pal Dil Ke Paas", url: "/songs/Pal_Pal_Dil_Ke_Paas.mp3" },
+      { name: "O Mere Dil Ke Chain", url: "/songs/O_Mere_Dil_Ke_Chain.mp3" },
+      { name: "Mere Samnewali Khidki Mein", url: "/songs/Mere_Samnewali_Khidki_Mein.mp3" },
+      { name: "Rimjhim Gire Sawan", url: "/songs/Rimjhim_Gire_Sawan.mp3" },
+      { name: "Jahan Mein Aesa Kaun Hai", url: "/songs/Jahan_Mein_Aesa_Kaun_Hai.mp3" },
+      { name: "Abhi Na Jao Chhod Kar", url: "/songs/Abhi_Na_Jao_Chhod_Kar.mp3" },
+      { name: "Aap Ki Ankhon Mein Kuch", url: "/songs/Aap_Ki_Ankhon_Mein_Kuch.mp3" },
+      { name: "Aanewala Pal Janewala Hai", url: "/songs/Aanewala_Pal_Janewala_Hai.mp3" }
     ]
   },
   {
