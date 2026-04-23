@@ -13,7 +13,17 @@ const stations = [
     fm: "89.5 FM",
     tracks: [
       { name: "Stay With Me", url: "/songs/Stay_With_Me.mp3" },
-      { name: "Fly Me To The Moon", url: "/songs/Fly_Me_To_The_Moon.mp3" }
+      { name: "Fly Me To The Moon", url: "/songs/Fly_Me_To_The_Moon.mp3" },
+      { name: "Flyday Chinatown", url: "/songs/Flyday_Chinatown.mp3" },
+      { name: "Midnight Pretenders", url: "/songs/Midnight_Pretenders" },
+      { name: "4:00 AM", url: "/songs/4_00_AM.mp3" },
+      { name: "Fantasy", url: "/songs/Fantasy.mp3" },
+      { name: "Tokyo Reggie", url: "/songs/Tokyo_Reggie.mp3" },
+      { name: "Sayonara Fujisan", url: "/songs/Sayonara_Fujisan.mp3" },
+      { name: "Love Was Really Gone", url: "/songs/Love_Was_Really_Gone.mp3" },
+      { name: "Machi no Dorufin", url: "/songs/machi_no_dorufin.mp3" },
+      { name: "Telephone Number", url: "/songs/Telephone_Number.mp3" },
+      { name: "Last Summer Whisper", url: "/songs/Last_Summer_Whisper.mp3" },
     ]
   },
   {
@@ -24,7 +34,18 @@ const stations = [
       { name: "Omana Penne", url: "/songs/Omana_Penne.mp3" },
       { name: "Oh Supernova", url: "/songs/Oh_Supernova.mp3" },
       { name: "Hosanna", url: "/songs/Hosanna.mp3" },
-      { name: "Adiyae Kolluthey", url: "/songs/Adiyae_Kolluthey.mp3" }
+      { name: "Annul Maelae", url: "/songs/Annul-Maelae.mp3" },
+      { name: "Appadi Podu", url: "/songs/Appadi_Podu.mp3" },
+      { name: "Innum Konjam Neram", url: "/songs/Innum-Konjam-Neram.mp3" },
+      { name: "Loosu Penne", url: "/songs/Loosu-Penne.mp3" },
+      { name: "Munbe Vaa", url: "/songs/Munbe_Vaa.mp3.mp3" },
+      { name: "Mundhinam Parthene", url: "/songs/Mundhinam-Parthene.mp3" },
+      { name: "Nenjukkul Peidhidum", url: "/songs/Nenjukkul-Peidhidum.mp3" },
+      { name: "Pachchai Nirame", url: "/songs/Pachchai-Nirame.mp3" },
+      { name: "Raja Raja Chozhan Naan", url: "/songs/Raja_Raja_Chozhan_Naan.mp3" },
+      { name: "Suttum Vizhi", url: "/songs/Suttum-Vizhi.mp3" },
+      { name: "Aaoromale", url: "/songs/Aaoromale.mp3" },
+      { name: "Adiyae Kolluthey", url: "/songs/Adiyae_Kolluthey.mp3" },
     ]
   },
   {
